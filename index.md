@@ -1,6 +1,6 @@
 # Trey Ford
 
-Cybersecurity executive and strategic advisor. IANS Faculty. Former GM of Black Hat.
+Cybersecurity executive and strategic advisor. IANS Faculty. Former Black Hat GM.
 
 ## Background
 
