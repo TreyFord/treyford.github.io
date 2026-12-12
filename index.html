@@ -74,7 +74,8 @@ a:hover{color:var(--accent-hover)}
 .logo-wall{display:flex;flex-wrap:wrap;align-items:center;gap:26px 34px;justify-content:flex-start}
 .logo-cell{display:flex;align-items:center;justify-content:center;opacity:0.55;transition:all .2s;border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:#fff;min-width:110px;min-height:44px}
 .logo-cell:hover{opacity:1;border-color:var(--accent);box-shadow:var(--shadow);transform:translateY(-2px)}
-.logo-cell img{display:block;width:auto;height:auto;max-width:100%;max-height:42px;user-select:none;-webkit-user-drag:none}
+.logo-cell:hover img{filter:grayscale(0%) brightness(0.5)}
+.logo-cell img{display:block;width:auto;height:auto;max-width:100%;max-height:42px;user-select:none;-webkit-user-drag:none;filter:grayscale(100%) brightness(0.18)}
 .logo-cell span{font-family:var(--mono);font-size:0.72rem;color:var(--ink3);letter-spacing:.02em}
 .roles-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
 .role-card{padding:22px 24px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;transition:all .15s}
