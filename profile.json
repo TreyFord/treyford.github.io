@@ -1,0 +1,28 @@
+{
+  "name": "Trey Ford",
+  "url": "https://asktrey.com",
+  "description": "Cybersecurity executive and strategic advisor. Chief Strategy & Trust Officer at Bugcrowd, IANS Research Faculty, Black Hat Review Board, Momentum Cyber Senior Advisor.",
+  "image": "https://asktrey.com/headshot.jpg",
+  "sameAs": [
+    "https://linkedin.com/in/treyford",
+    "https://www.ians.com/faculty/trey-ford",
+    "https://blackhat.com/review-board.html",
+    "https://momentumcyber.com/team/"
+  ],
+  "roles": [
+    { "title": "Chief Strategy & Trust Officer", "org": "Bugcrowd" },
+    { "title": "Faculty Member", "org": "IANS Research", "url": "https://www.ians.com/faculty/trey-ford" },
+    { "title": "Review Board Member", "org": "Black Hat", "url": "https://blackhat.com/review-board.html" },
+    { "title": "Senior Advisor", "org": "Momentum Cyber", "url": "https://momentumcyber.com/team/" },
+    { "title": "Strategic Advisor", "org": "Independent" }
+  ],
+  "mediaArchive": {
+    "url": "https://media.asktrey.com",
+    "data": "https://media.asktrey.com/data.json",
+    "llmsTxt": "https://media.asktrey.com/llms.txt"
+  },
+  "contact": {
+    "email": "info@asktrey.com",
+    "linkedin": "https://linkedin.com/in/treyford"
+  }
+}

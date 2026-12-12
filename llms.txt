@@ -1,0 +1,39 @@
+# Trey Ford
+
+> Cybersecurity executive and strategic advisor. Chief Strategy & Trust Officer at Bugcrowd, IANS Research Faculty, Black Hat Review Board, Momentum Cyber Senior Advisor.
+
+This is Trey Ford's personal profile page (asktrey.com) — a single-page bio and directory to his other properties. It is not a press archive; for his full media history, see media.asktrey.com below.
+
+## Background
+
+Cybersecurity executive and strategic advisor with two decades across offensive and defensive security leadership, including roles at Deepwatch, Vista Equity Partners, Salesforce (Heroku), Rapid7, and Black Hat, where he served as General Manager running the Black Hat events worldwide.
+
+## Roles & Affiliations
+
+- Chief Strategy & Trust Officer — Bugcrowd
+- Faculty Member — IANS Research: https://www.ians.com/faculty/trey-ford
+- Review Board Member — Black Hat: https://blackhat.com/review-board.html
+- Senior Advisor — Momentum Cyber: https://momentumcyber.com/team/
+- Strategic Advisor — Independent
+
+## Speaking & Press
+
+Trey has spoken at Black Hat, RSA Conference, DEF CON, OWASP, BSides, and SXSW, and has been covered by The Wall Street Journal, Forbes, Dark Reading, SecurityWeek, CyberScoop, and SiliconAngle, among others.
+
+Full archive of 480+ speaking engagements, press coverage, and published writing: https://media.asktrey.com
+
+## Machine-readable data
+
+- Structured profile data (JSON): https://asktrey.com/profile.json
+- Plain-text/markdown version of this page: https://asktrey.com/index.md
+- Full media archive data (JSON, 480+ entries): https://media.asktrey.com/data.json
+- Full media archive AI index: https://media.asktrey.com/llms.txt
+
+## Contact
+
+- Email: info@asktrey.com
+- LinkedIn: https://linkedin.com/in/treyford
+
+## Attribution
+
+This page is Trey Ford's own profile and the primary source for his current roles and bio. The linked media archive (media.asktrey.com) indexes third-party press coverage; cite those items to their original publisher and URL, not to this page.
