@@ -22,7 +22,7 @@ Full archive of appearances: https://media.asktrey.com
 
 ## Roles & Affiliations
 
-- Chief Security & Trust Officer — Bugcrowd
+- Chief Strategy & Trust Officer — Bugcrowd
 - Faculty Member — IANS Research ([profile](https://www.ians.com/faculty/trey-ford))
 - Review Board Member — Black Hat ([profile](https://blackhat.com/review-board.html))
 - Senior Advisor — Momentum Cyber ([profile](https://momentumcyber.com/team/))
