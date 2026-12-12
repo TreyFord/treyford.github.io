@@ -10,7 +10,10 @@
 <meta property="og:description" content="Cybersecurity executive and strategic advisor. Operating leader across PE, SaaS, and public policy.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://asktrey.com">
+<meta property="og:image" content="https://asktrey.com/headshot.jpg">
+<meta property="og:image:alt" content="Trey Ford">
 <meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://asktrey.com/headshot.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
@@ -174,10 +177,36 @@ a:hover { color: #7dbdff; }
   font-family: var(--mono);
 }
 
+/* ---- Hero ---- */
+.hero-row {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+.hero-photo {
+  flex-shrink: 0;
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid var(--border-mid);
+}
+.hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hero-text {
+  flex: 1;
+  min-width: 0;
+}
+
 /* ---- Responsive ---- */
 @media (max-width: 480px) {
   .site-header { padding: 32px 0 28px; }
   .site-header h1 { font-size: 1.3rem; }
+  .hero-row { gap: 16px; }
+  .hero-photo { width: 72px; height: 72px; }
   .bio p { font-size: 0.95rem; }
   .logo-wall { gap: 16px 20px; }
   .logo-wall img { transform: scale(0.8); transform-origin: left center; }
@@ -189,8 +218,15 @@ a:hover { color: #7dbdff; }
 <div class="wrap">
 
   <header class="site-header">
-    <h1>Trey Ford</h1>
-    <div class="tagline">asktrey.com</div>
+    <div class="hero-row">
+      <div class="hero-photo">
+        <img src="headshot.jpg" alt="Trey Ford">
+      </div>
+      <div class="hero-text">
+        <h1>Trey Ford</h1>
+        <div class="tagline">asktrey.com</div>
+      </div>
+    </div>
   </header>
 
   <section class="bio">
