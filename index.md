@@ -1,6 +1,6 @@
 # Trey Ford
 
-Cybersecurity executive and strategic advisor. CSTO at Bugcrowd. IANS Faculty. Former GM of Black Hat.
+Cybersecurity executive and strategic advisor. IANS Faculty. Former GM of Black Hat.
 
 ## Background
 
@@ -22,7 +22,7 @@ Full archive of appearances: https://media.asktrey.com
 
 ## Roles & Affiliations
 
-- Chief Strategy & Trust Officer — Bugcrowd
+- Chief Security & Trust Officer — Bugcrowd
 - Faculty Member — IANS Research ([profile](https://www.ians.com/faculty/trey-ford))
 - Review Board Member — Black Hat ([profile](https://blackhat.com/review-board.html))
 - Senior Advisor — Momentum Cyber ([profile](https://momentumcyber.com/team/))
