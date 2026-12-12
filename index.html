@@ -1,301 +1,39 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Trey Ford — asktrey.com</title>
-<meta name="description" content="Trey Ford is a cybersecurity executive and strategic advisor. Operating leader across PE, SaaS, and public policy. Former GM, Black Hat.">
-<meta name="theme-color" content="#0b0d0f">
-<meta property="og:title" content="Trey Ford — asktrey.com">
-<meta property="og:description" content="Cybersecurity executive and strategic advisor. Operating leader across PE, SaaS, and public policy.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://asktrey.com">
-<meta property="og:image" content="https://asktrey.com/headshot.jpg">
-<meta property="og:image:alt" content="Trey Ford">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://asktrey.com/headshot.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
-<style>
-:root {
-  --bg: #0b0d0f;
-  --surface: #13161a;
-  --surface2: #1a1e24;
-  --border: rgba(255,255,255,0.07);
-  --border-mid: rgba(255,255,255,0.13);
-  --text: #e2e8f0;
-  --text2: #94a3b8;
-  --text3: #64748b;
-  --accent: #4da3ff;
-  --accent-dim: rgba(77,163,255,0.08);
-  --mono: 'DM Mono', 'Courier New', monospace;
-  --sans: 'DM Sans', system-ui, sans-serif;
-}
-
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html { color-scheme: dark; }
-body {
-  background: var(--bg);
-  color: var(--text);
-  font-family: var(--sans);
-  font-size: 15px;
-  line-height: 1.6;
-  min-height: 100vh;
-  -webkit-font-smoothing: antialiased;
-}
-a { color: var(--accent); text-decoration: none; transition: color 0.15s; }
-a:hover { color: #7dbdff; }
-
-.wrap {
-  max-width: 680px;
-  margin: 0 auto;
-  padding: 0 24px;
-}
-
-/* ---- Header ---- */
-.site-header {
-  padding: 48px 0 40px;
-  border-bottom: 1px solid var(--border);
-}
-.site-header h1 {
-  font-family: var(--mono);
-  font-size: 1.5rem;
-  font-weight: 500;
-  letter-spacing: -0.02em;
-  margin-bottom: 4px;
-}
-.site-header .tagline {
-  font-size: 0.85rem;
-  color: var(--text3);
-  font-family: var(--mono);
-}
-
-/* ---- Bio ---- */
-.bio {
-  padding: 36px 0;
-  border-bottom: 1px solid var(--border);
-}
-.bio p {
-  color: var(--text2);
-  font-size: 1.05rem;
-  line-height: 1.7;
-  max-width: 580px;
-}
-.bio p + p {
-  margin-top: 12px;
-}
-
-/* ---- Sections ---- */
-.section {
-  padding: 32px 0;
-  border-bottom: 1px solid var(--border);
-}
-.section-label {
-  font-family: var(--mono);
-  font-size: 0.7rem;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--text3);
-  margin-bottom: 16px;
-}
-
-/* ---- Logo wall ---- */
-.logo-wall {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 20px 28px;
-}
-.logo-wall img {
-  width: auto;
-  opacity: 0.4;
-  transition: opacity 0.2s;
-  user-select: none;
-  -webkit-user-drag: none;
-}
-.logo-wall img:hover {
-  opacity: 0.65;
-}
-
-/* ---- Current roles ---- */
-.roles {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-.role {
-  padding: 14px 16px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-}
-.role-title {
-  font-weight: 600;
-  font-size: 0.9rem;
-  margin-bottom: 2px;
-}
-.role-org {
-  font-size: 0.8rem;
-  color: var(--text3);
-}
-
-/* ---- Contact ---- */
-.contact-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-.contact-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 8px 16px;
-  background: var(--surface);
-  border: 1px solid var(--border-mid);
-  border-radius: 8px;
-  font-size: 0.85rem;
-  color: var(--text2);
-  transition: border-color 0.15s, color 0.15s, background 0.15s;
-}
-.contact-link:hover {
-  border-color: var(--accent);
-  color: var(--text);
-  background: var(--surface2);
-}
-.contact-link svg {
-  width: 16px;
-  height: 16px;
-  flex-shrink: 0;
-}
-
-/* ---- Footer ---- */
-.site-footer {
-  padding: 24px 0 48px;
-  font-size: 0.75rem;
-  color: var(--text3);
-  font-family: var(--mono);
-}
-
-/* ---- Hero ---- */
-.hero-row {
-  display: flex;
-  gap: 24px;
-  align-items: center;
-}
-.hero-photo {
-  flex-shrink: 0;
-  width: 88px;
-  height: 88px;
-  border-radius: 50%;
-  overflow: hidden;
-  border: 2px solid var(--border-mid);
-}
-.hero-photo img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.hero-text {
-  flex: 1;
-  min-width: 0;
-}
-
-/* ---- Responsive ---- */
-@media (max-width: 480px) {
-  .site-header { padding: 32px 0 28px; }
-  .site-header h1 { font-size: 1.3rem; }
-  .hero-row { gap: 16px; }
-  .hero-photo { width: 72px; height: 72px; }
-  .bio p { font-size: 0.95rem; }
-  .logo-wall { gap: 16px 20px; }
-  .logo-wall img { transform: scale(0.8); transform-origin: left center; }
-}
-</style>
-</head>
-<body>
-
-<div class="wrap">
-
-  <header class="site-header">
-    <div class="hero-row">
-      <div class="hero-photo">
-        <img src="headshot.jpg" alt="Trey Ford">
-      </div>
-      <div class="hero-text">
-        <h1>Trey Ford</h1>
-        <div class="tagline">asktrey.com</div>
-      </div>
-    </div>
-  </header>
-
-  <section class="bio">
-    <p>Cybersecurity executive and strategic advisor with two decades in the trenches. I've run security programs, built trust organizations, managed a $25M global event business, and advised PE firms on cyber risk across 100+ acquisitions.</p>
-    <p>I help companies figure out the hard problems they'd rather not think about.</p>
-  </section>
-
-  <section class="section">
-    <div class="section-label">On stage</div>
-    <div class="logo-wall">
-      <img src="logos/black-hat.png" alt="Black Hat" style="height:40px">
-      <img src="logos/rsac.png" alt="RSA Conference" style="height:34px">
-      <img src="logos/defcon.png" alt="DEF CON" style="height:22px">
-      <img src="logos/owasp.png" alt="OWASP" style="height:28px">
-      <img src="logos/bsides.png" alt="BSides" style="height:26px">
-      <img src="logos/sxsw.png" alt="SXSW" style="height:28px">
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="section-label">In the press</div>
-    <div class="logo-wall">
-      <img src="logos/wsj.png" alt="The Wall Street Journal" style="height:18px">
-      <img src="logos/forbes.png" alt="Forbes" style="height:30px">
-      <img src="logos/dark-reading.png" alt="Dark Reading" style="height:36px">
-      <img src="logos/securityweek.png" alt="SecurityWeek" style="height:20px">
-      <img src="logos/cyberscoop.png" alt="CyberScoop" style="height:18px">
-      <img src="logos/siliconangle.png" alt="SiliconAngle" style="height:22px">
-    </div>
-    <a href="https://media.asktrey.com" style="display:inline-flex;align-items:center;gap:8px;margin-top:20px;padding:10px 20px;font-family:var(--mono);font-size:0.85rem;color:var(--text1);letter-spacing:0.03em;border:1px solid var(--border);border-radius:8px;transition:all 0.2s;text-decoration:none" onmouseover="this.style.borderColor='var(--accent)';this.style.color='var(--accent)'" onmouseout="this.style.borderColor='var(--border)';this.style.color='var(--text1)'">480+ appearances &rarr; media.asktrey.com</a>
-  </section>
-
-  <section class="section">
-    <div class="section-label">Currently</div>
-    <div class="roles">
-      <div class="role">
-        <div class="role-title">Chief Security & Trust Officer</div>
-        <div class="role-org">Bugcrowd</div>
-      </div>
-      <div class="role">
-        <div class="role-title">Faculty Member</div>
-        <div class="role-org">IANS Research</div>
-      </div>
-      <div class="role">
-        <div class="role-title">Strategic Advisor</div>
-        <div class="role-org">Independent</div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="section-label">Get in touch</div>
-    <div class="contact-links">
-      <a href="mailto:info@asktrey.com" class="contact-link">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg>
-        info@asktrey.com
-      </a>
-      <a href="https://linkedin.com/in/treyford" class="contact-link" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-        LinkedIn
-      </a>
-    </div>
-  </section>
-
-  <footer class="site-footer">
-    &copy; 2026 Trey Ford
-  </footer>
-
-</div>
-
-</body>
-</html>
+Trey Ford — asktrey.com *,::before,::after{box-sizing:border-box;margin:0;padding:0} :root{ --bg:#ffffff; --surface:#fbfdff; --line:#e2e8f0; --line-strong:#cbd5e1; --ink:#0f172a; --ink2:#334155; --ink3:#64748b; --accent:#155eea; --accent-hover:#0e4ec9; --accent-soft:#eef3ff; --gray:#64748b; --gray-soft:#f1f5f9; --sans:'DM Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; --serif:'Source Serif 4',Georgia,'Times New Roman',Times,serif; --mono:'DM Mono',ui-monospace,'SFMono-Regular',Menlo,monospace; --radius:12px; --shadow:0 1px 3px rgba(0,0,0,0.06); --shadow-hover:0 12px 28px rgba(2,6,23,0.06),0 1px 3px rgba(0,0,0,0.06); } html{font-size:16px;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased} body{min-height:100vh;line-height:1.6} a{color:var(--accent);text-decoration:none} a:hover{color:var(--accent-hover)} :focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px} .wrap{max-width:1060px;margin:0 auto;padding:0 28px} .site-header{padding:64px 0 48px;border-bottom:1px solid var(--line)} .hero-row{display:flex;gap:34px;align-items:flex-start} .hero-photo{flex-shrink:0;width:132px;height:132px;border-radius:50%;overflow:hidden;border:2px solid var(--line-strong);background:var(--gray-soft)} .hero-photo img{width:100%;height:100%;object-fit:cover;display:block} .hero-text{flex:1;min-width:0} .hero-text h1{font-family:var(--serif);font-size:2.6rem;font-weight:700;letter-spacing:-.03em;line-height:1.1;margin:0} .hero-text .tagline{font-family:var(--mono);font-size:0.85rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink3);margin-top:8px} .hero-bio{color:var(--ink2);font-size:1.1rem;margin-top:20px;max-width:62ch;line-height:1.7} .hero-cta{display:inline-flex;align-items:center;gap:10px;margin-top:26px;padding:14px 26px;border:1px solid var(--line);border-radius:11px;background:#fff;color:var(--ink);font-size:0.95rem;font-weight:600;font-family:var(--sans);transition:all .15s;text-decoration:none} .hero-cta:hover{border-color:var(--accent-hover);color:var(--accent);background:var(--accent-soft);text-decoration:none;box-shadow:var(--shadow-hover)} .hero-cta svg{width:16px;height:16px;flex-shrink:0} .section{padding:56px 0;border-bottom:1px solid var(--line)} .section:last-child{border-bottom:none} .section-header{display:flex;align-items:baseline;gap:14px;margin-bottom:30px;flex-wrap:wrap} .section-label{font-family:var(--mono);font-size:0.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink3)} .section-header h2{font-family:var(--serif);font-size:1.9rem;font-weight:700;letter-spacing:-.02em;color:var(--ink);margin:0} .bio-section{padding-top:0} .bio-section p{color:var(--ink2);font-size:1.08rem;line-height:1.75;max-width:64ch} .bio-section p+ p{margin-top:14px} .logo-wall{display:flex;flex-wrap:wrap;align-items:center;gap:26px 34px;justify-content:flex-start} .logo-cell{display:flex;align-items:center;justify-content:center;opacity:0.55;transition:all .2s;border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:#fff;min-width:110px;min-height:44px} .logo-cell:hover{opacity:1;border-color:var(--accent);box-shadow:var(--shadow);transform:translateY(-2px)} .logo-cell img{display:block;width:auto;height:auto;max-width:100%;max-height:42px;user-select:none;-webkit-user-drag:none} .logo-cell span{font-family:var(--mono);font-size:0.72rem;color:var(--ink3);letter-spacing:.02em} .roles-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px} .role-card{padding:22px 24px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;transition:all .15s} .role-card:hover{border-color:var(--line-strong);box-shadow:var(--shadow-hover)} .role-title{font-weight:700;font-size:1.05rem;color:var(--ink);margin-bottom:4px} .role-org{font-family:var(--mono);font-size:0.82rem;color:var(--ink3);letter-spacing:.02em} .contact-grid{display:flex;flex-wrap:wrap;gap:16px} .contact-link{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border:1px solid var(--line);border-radius:11px;background:#fff;color:var(--ink2);font-size:0.95rem;font-family:var(--sans);transition:all .15s;text-decoration:none} .contact-link:hover{border-color:var(--accent-hover);color:var(--accent);background:var(--accent-soft);text-decoration:none} .contact-link svg{width:17px;height:17px;flex-shrink:0} .site-footer{padding:40px 0 72px;color:var(--ink3);font-size:0.8rem;font-family:var(--mono);letter-spacing:.04em;text-align:center;border-top:1px solid var(--line)} @media(max-width:768px){ .wrap{padding:0 22px} .site-header{padding:48px 0 34px} .hero-row{flex-direction:column;align-items:center;text-align:center} .hero-photo{width:104px;height:104px} .hero-text h1{font-size:2.1rem} .hero-bio{max-width:none;text-align:center} .hero-cta{justify-content:center;width:100%} .section{padding:44px 0} .section-header{flex-direction:column;align-items:flex-start;gap:10px} .section-header h2{font-size:1.6rem} .logo-wall{gap:18px 22px} .logo-cell{min-width:94px;min-height:38px;padding:8px 12px} .logo-cell img{max-height:34px} } @media(max-width:480px){ .hero-photo{width:88px;height:88px} .hero-text h1{font-size:1.8rem} .contact-link{width:100%;justify-content:center} }
+[Image blocked: Trey Ford]
+Trey Ford
+asktrey.com
+Cybersecurity executive and strategic advisor. CSTO at Bugcrowd. IANS Faculty. Former GM of Black Hat. I help companies figure out the hard problems they'd rather not think about.
+View 480+ media appearances →
+About
+Background
+Cybersecurity executive and strategic advisor with two decades in the trenches. I've run security programs, built trust organizations, managed a $25M global event business, and advised PE firms on cyber risk across 100+ acquisitions.
+I help companies figure out the hard problems they'd rather not think about.
+On stage
+Speaking & Events
+[Image blocked: Black Hat]
+[Image blocked: RSA Conference]
+[Image blocked: DEF CON]
+[Image blocked: OWASP]
+[Image blocked: BSides]
+[Image blocked: SXSW]
+In the press
+Media Coverage
+[Image blocked: The Wall Street Journal]
+[Image blocked: Forbes]
+[Image blocked: Dark Reading]
+[Image blocked: SecurityWeek]
+[Image blocked: CyberScoop]
+[Image blocked: SiliconAngle]
+Explore the full archive of 480+ appearances →
+Currently
+Roles & Advisories
+Chief Security & Trust Officer
+Bugcrowd
+Faculty Member
+IANS Research
+Strategic Advisor
+Independent
+Get in touch
+Contact
+info@asktrey.com LinkedIn
+© 2026 Trey Ford
