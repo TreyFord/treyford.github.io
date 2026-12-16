@@ -64,6 +64,8 @@ a:hover{color:var(--accent-hover)}
 
 .other-lines{padding:32px 0 56px}
 .other-lines .label{font-family:var(--mono);font-size:0.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink3);margin-bottom:14px}
+.side-label{font-family:var(--mono);font-size:0.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink3);margin:18px 0 8px}
+.side-label:first-child{margin-top:0}
 .line-links{display:flex;flex-direction:column;gap:10px}
 .line-links a{font-size:1rem;font-weight:600;color:var(--ink);padding:14px 18px;border:1px solid var(--line);border-radius:var(--radius);transition:all .15s}
 .line-links a:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
