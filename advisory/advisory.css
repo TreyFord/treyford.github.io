@@ -71,8 +71,13 @@ a:hover{color:var(--accent-hover)}
 .line-links a:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
 .line-links a span{display:block;font-family:var(--mono);font-weight:400;font-size:0.82rem;color:var(--ink3);margin-top:3px}
 
-.site-footer{padding:40px 0 72px;color:var(--ink3);font-size:0.8rem;font-family:var(--mono);letter-spacing:.04em;text-align:center;border-top:1px solid var(--line)}
+.site-footer{padding:16px 0 72px;color:var(--ink3);font-size:0.8rem;font-family:var(--mono);letter-spacing:.04em;text-align:center;border-top:1px solid var(--line)}
 .footer-mark{display:inline-block;vertical-align:middle;margin-right:8px;color:var(--ink3)}
+a.footer-mark:hover{color:var(--ink)}
+.footer-links{padding:36px 0 0;text-align:center;font-family:var(--mono);font-size:0.8rem;letter-spacing:.04em;color:var(--ink3)}
+.footer-links a{color:var(--ink3);font-weight:500}
+.footer-links a:hover{color:var(--accent)}
+.footer-links .sep{margin:0 10px;color:var(--line-strong)}
 
 @media(max-width:600px){
   .adv-header h1{font-size:1.7rem}
