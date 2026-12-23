@@ -84,11 +84,13 @@ a:hover{color:var(--accent-hover)}
 .logo-cell img{display:block;width:auto;height:auto;max-width:100%;max-height:42px;user-select:none;-webkit-user-drag:none;filter:grayscale(100%) brightness(0.18)}
 .logo-cell span{font-family:var(--mono);font-size:0.72rem;color:var(--ink3);letter-spacing:.02em}
 .roles-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
-.role-card{padding:22px 24px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;transition:all .15s}
+.role-card{position:relative;padding:22px 24px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;transition:all .15s}
 .role-card:hover{border-color:var(--line-strong);box-shadow:var(--shadow-hover)}
 a.role-card:hover{border-color:var(--accent)}
-.role-title{font-weight:700;font-size:1.05rem;color:var(--ink);margin-bottom:4px}
+.role-title{font-weight:700;font-size:1.05rem;color:var(--ink);margin-bottom:4px;padding-right:64px}
 .role-org{font-family:var(--mono);font-size:0.82rem;color:var(--ink3);letter-spacing:.02em}
+.role-logo{position:absolute;top:22px;right:24px;height:20px;width:auto;max-width:72px;object-fit:contain;filter:grayscale(100%) brightness(0.18);opacity:.55;transition:all .2s}
+.role-card:hover .role-logo{filter:grayscale(0%) brightness(0.5);opacity:1}
 .contact-grid{display:flex;flex-wrap:wrap;gap:16px}
 .contact-link{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border:1px solid var(--line);border-radius:11px;background:#fff;color:var(--ink2);font-size:0.95rem;font-family:var(--sans);transition:all .15s;text-decoration:none}
 .contact-link:hover{border-color:var(--accent-hover);color:var(--accent);background:var(--accent-soft);text-decoration:none}
@@ -178,18 +180,22 @@ a.footer-mark:hover{color:var(--ink)}
     </div>
     <div class="roles-grid">
       <a href="https://www.bugcrowd.com/about/leadership/trey-ford/" class="role-card" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;cursor:pointer">
+        <img class="role-logo" src="logos/bugcrowd.png" alt="">
         <div class="role-title">Chief Strategy &amp; Trust Officer</div>
         <div class="role-org">Bugcrowd</div>
       </a>
       <a href="https://www.ians.com/faculty/trey-ford" class="role-card" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;cursor:pointer">
+        <img class="role-logo" src="logos/ians.svg" alt="">
         <div class="role-title">Faculty Member</div>
         <div class="role-org">IANS Research</div>
       </a>
       <a href="https://blackhat.com/review-board.html#:~:text=Trey%20Ford,Bugcrowd" class="role-card" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;cursor:pointer">
+        <img class="role-logo" src="logos/black-hat.png" alt="">
         <div class="role-title">Review Board Member</div>
         <div class="role-org">Black Hat</div>
       </a>
       <a href="https://momentumcyber.com/team/#:~:text=Trey%20Ford,Trust%20Officer%2C%20Bugcrowd" class="role-card" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;cursor:pointer">
+        <img class="role-logo" src="logos/momentum-cyber.png" alt="">
         <div class="role-title">Senior Advisor</div>
         <div class="role-org">Momentum Cyber</div>
       </a>
