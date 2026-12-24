@@ -245,6 +245,13 @@ btnV.addEventListener("click", () => {
   chartView.style.display = "none"; vtView.classList.add("open");
 });
 
+// On a phone-sized screen, the vertical layout reads far better than the
+// horizontal chart, so default to it there. This only sets the starting
+// view; the toggle still works normally either way.
+if(window.matchMedia("(max-width: 768px)").matches){
+  btnV.click();
+}
+
 const overlay = document.getElementById("overlay");
 const cardLogo = document.getElementById("card-logo");
 const cardOrg = document.getElementById("card-org");
