@@ -30,7 +30,12 @@
     <span><i class="swatch sw-edu"></i> Education &amp; credentials</span>
   </div>
 
-  <div class="chart">
+  <div class="view-toggle">
+    <button id="btn-horizontal" class="active">Horizontal</button>
+    <button id="btn-vertical">Vertical (mobile)</button>
+  </div>
+
+  <div class="chart" id="chart-view">
     <div class="axis" id="axis"></div>
     <div class="band">
       <div class="band-title">Primary roles</div>
@@ -44,6 +49,21 @@
       <div class="band-title">Education &amp; credentials</div>
       <div class="lane" id="lane-education"><div class="lane-grid"></div></div>
     </div>
+  </div>
+
+  <div class="vt" id="vt-view">
+    <div class="vt-now">Now</div>
+
+    <div class="vt-section-title">Primary roles</div>
+    <div class="vt-spine" id="vt-list-primary"></div>
+
+    <div class="vt-section-title">Concurrent &amp; ongoing affiliations</div>
+    <div class="vt-spine" id="vt-list-ongoing"></div>
+
+    <div class="vt-section-title">Education &amp; credentials</div>
+    <div class="vt-spine" id="vt-list-education"></div>
+
+    <div class="vt-begin">1993 — career begins</div>
   </div>
 
   <div class="footer-links"><a href="/advisory/">Advisory</a><span class="sep">&middot;</span><a href="https://media.asktrey.com">Media</a></div>

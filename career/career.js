@@ -169,6 +169,81 @@ renderBand(primary, document.getElementById("lane-primary"), "primary");
 renderBand(ongoing, document.getElementById("lane-ongoing"), "ongoing", ONGOING_ROW_H, ONGOING_ROW_GAP);
 renderBand(education, document.getElementById("lane-education"), "edu");
 
+// Three independent spines (one per band) instead of one merged list — a
+// single interleaved feed of 29 items read as overpopulated. Splitting by
+// band matches the horizontal chart's own grouping and lets each section
+// breathe. Within a band: current items first (newest-started first), then
+// past items, most recently ended first.
+function sortForVertical(items){
+  const copy = items.map(i => ({...i}));
+  copy.forEach(i => {
+    i.sortEnd = i.end === "present" ? Infinity : i.end;
+    i.isCurrent = i.sortEnd >= PRESENT;
+  });
+  copy.sort((a,b) => {
+    if(a.isCurrent !== b.isCurrent) return a.isCurrent ? -1 : 1;
+    if(a.isCurrent) return b.start - a.start;
+    return (b.sortEnd - a.sortEnd) || (b.start - a.start);
+  });
+  return copy;
+}
+
+function buildVerticalSection(items, kind, containerId){
+  const list = document.getElementById(containerId);
+  list.innerHTML = "";
+  sortForVertical(items).forEach(item => {
+    const row = document.createElement("div");
+    row.className = "vt-item " + (kind !== "primary" ? kind : "");
+    row.innerHTML = `<div class="vt-dot"></div>`;
+
+    const card = document.createElement("div");
+    card.className = "vt-card";
+
+    const chip = document.createElement("div");
+    chip.className = "vt-chip";
+    if(item.logo){
+      const img = document.createElement("img");
+      img.src = item.logo; img.alt = item.org;
+      chip.appendChild(img);
+    } else if(item.initials){
+      chip.textContent = item.initials;
+    }
+    card.appendChild(chip);
+
+    const body = document.createElement("div");
+    body.className = "vt-body";
+    body.innerHTML = `
+      <div class="vt-org">${item.org}</div>
+      <div class="vt-title">${item.title}</div>
+      <div class="vt-dates">${dateLabel(item)}</div>
+    `;
+    card.appendChild(body);
+    row.appendChild(card);
+    row.addEventListener("click", () => openCard(item));
+    list.appendChild(row);
+  });
+}
+
+function buildVertical(){
+  buildVerticalSection(primary, "primary", "vt-list-primary");
+  buildVerticalSection(ongoing, "ongoing", "vt-list-ongoing");
+  buildVerticalSection(education, "edu", "vt-list-education");
+}
+buildVertical();
+
+const btnH = document.getElementById("btn-horizontal");
+const btnV = document.getElementById("btn-vertical");
+const chartView = document.getElementById("chart-view");
+const vtView = document.getElementById("vt-view");
+btnH.addEventListener("click", () => {
+  btnH.classList.add("active"); btnV.classList.remove("active");
+  chartView.style.display = ""; vtView.classList.remove("open");
+});
+btnV.addEventListener("click", () => {
+  btnV.classList.add("active"); btnH.classList.remove("active");
+  chartView.style.display = "none"; vtView.classList.add("open");
+});
+
 const overlay = document.getElementById("overlay");
 const cardLogo = document.getElementById("card-logo");
 const cardOrg = document.getElementById("card-org");
