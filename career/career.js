@@ -54,7 +54,7 @@ const ongoing = [
 
 const education = [
   {org:"Harvard Business School", title:"Executive Education", start:2018.0, end:2020.0, confirmed:true, logo:"icons/hbs.png",
-   stats:["Night-school, completed while working full time","Program for Leadership Development (PLD29)","Changing the Game: Negotiation and Competitive Decision-Making","Corporate Directorship Certificate: Making Corporate Boards More Effective, Compensation Committees, and Audit Committees"]},
+   stats:["Night-school, completed while working full time","Program for Leadership Development (PLD29)","Changing the Game: Negotiation and Competitive Decision-Making","Corporate Directorship Certificate:","Making Corporate Boards More Effective","Compensation Committees","Audit Committees"]},
   {org:"SNHU", title:"BA, General Studies", start:2020.0, end:2021.0, confirmed:true, logo:"icons/snhu.png",
    stats:["Applied Mathematics emphasis","Philosophy minor","Night-school, completed while working full time","GPA: 4.0"]},
   {org:"UT Austin", title:"MS, Information, Security, and Privacy (MSISP)", start:2021.0, end:2023.0, confirmed:true, logo:"icons/ut.png",
