@@ -1,0 +1,82 @@
+/* Career timeline — extends advisory.css's shared tokens with three extra
+   categorical hues, used only here, to keep the three bands (primary role /
+   ongoing affiliation / education & credential) legible at a glance. */
+:root{
+  --teal:#0f8a7a;--teal-soft:#e9f8f5;
+  --violet:#7c3aed;--violet-soft:#f3ecfe;
+  --amber:#b45309;--amber-soft:#fef3c7;
+}
+
+.legend{display:flex;flex-wrap:wrap;gap:18px;margin:26px 0 22px;font-family:var(--mono);font-size:.72rem;color:var(--ink3)}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.swatch{width:16px;height:9px;border-radius:3px;display:inline-block}
+.sw-primary{background:var(--accent)}
+.sw-ongoing{background:var(--teal)}
+.sw-edu{background:var(--violet)}
+
+.chart{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);padding:20px 20px 10px;margin-bottom:12px;overflow-x:auto}
+.axis{position:relative;height:22px;margin-bottom:6px;min-width:860px}
+.axis .tick{position:absolute;top:0;font-family:var(--mono);font-size:.68rem;color:var(--ink3);transform:translateX(-50%)}
+.band{margin-bottom:18px;min-width:860px}
+.band-title{font-family:var(--mono);font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink3);margin-bottom:8px}
+.lane{position:relative;margin-bottom:6px}
+.lane-grid{position:absolute;inset:0;border-top:1px solid var(--line)}
+
+.spark{position:absolute;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:transform .15s}
+.spark-line{position:absolute;left:0;right:0;top:50%;height:3px;border-radius:2px;background:var(--teal);opacity:.5;transform:translateY(-50%)}
+.spark-line::before,.spark-line::after{content:"";position:absolute;top:50%;width:2px;height:12px;border-radius:1px;background:var(--teal);opacity:.9;transform:translateY(-50%)}
+.spark-line::before{left:-1px}
+.spark-line::after{right:-1px}
+.spark.primary .spark-line::before,.spark.primary .spark-line::after{background:var(--accent)}
+.spark.edu .spark-line::before,.spark.edu .spark-line::after{background:var(--violet)}
+.spark.primary .spark-line.forever::after{border-left-color:var(--accent)}
+.spark.edu .spark-line.forever::after{border-left-color:var(--violet)}
+.spark.fade-left .spark-line{background:linear-gradient(90deg,transparent,var(--teal) 55%)}
+
+/* Ongoing/perpetual: an arrowhead instead of an end-tick, so it reads as open-ended. */
+.spark-line.forever::after{
+  width:0;height:0;border-radius:0;background:none;right:-7px;top:50%;transform:translateY(-50%);
+  border-top:5px solid transparent;border-bottom:5px solid transparent;border-left:7px solid var(--teal);opacity:.9;
+}
+
+/* A soft, one-sided mark for a boundary that's more continuity than change
+   (e.g. a role folded straight into the next one at the same company). */
+.spark-line.soft-right::after{height:6px;top:50%;transform:translateY(0);opacity:.55}
+.spark-line.soft-left::before{height:6px;top:50%;transform:translateY(0);opacity:.55}
+.spark-chip{width:26px;height:26px;flex-shrink:0;border-radius:50%;background:#fff;border:2px solid var(--teal);display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative;z-index:2;box-shadow:0 1px 3px rgba(2,6,23,.12)}
+.spark-chip img{width:100%;height:100%;object-fit:contain;padding:2px;border-radius:50%}
+.spark-chip.initials{font-family:var(--mono);font-weight:700;font-size:.62rem;color:var(--teal)}
+.spark:hover{transform:translateY(-1px);z-index:5}
+.spark:hover .spark-line{opacity:.85}
+.spark:hover .spark-chip{box-shadow:var(--shadow-hover)}
+
+.spark.primary .spark-line{background:var(--accent)}
+.spark.primary .spark-chip{border-color:var(--accent)}
+.spark.primary .spark-chip.initials{color:var(--accent)}
+.spark.primary.fade-left .spark-line{background:linear-gradient(90deg,transparent,var(--accent) 55%)}
+.spark.edu .spark-line{background:var(--violet)}
+.spark.edu .spark-chip{border-color:var(--violet)}
+.spark.edu .spark-chip.initials{color:var(--violet)}
+.spark.edu.fade-left .spark-line{background:linear-gradient(90deg,transparent,var(--violet) 55%)}
+
+.overlay{position:fixed;inset:0;background:rgba(15,23,42,.55);display:flex;align-items:center;justify-content:center;padding:24px;z-index:50;opacity:0;pointer-events:none;transition:opacity .15s}
+.overlay.open{opacity:1;pointer-events:auto}
+.card{background:#fff;border-radius:18px;max-width:420px;width:100%;padding:28px 28px 24px;box-shadow:0 24px 60px rgba(2,6,23,.3);position:relative;border:1px solid var(--line-strong);transform:translateY(8px) scale(.98);transition:transform .15s}
+.overlay.open .card{transform:translateY(0) scale(1)}
+.card-close{position:absolute;top:14px;right:14px;width:28px;height:28px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:1rem;color:var(--ink3);display:flex;align-items:center;justify-content:center}
+.card-close:hover{color:var(--ink);border-color:var(--line-strong)}
+.card-top{display:flex;align-items:center;gap:14px;margin-bottom:16px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.card-logo{width:54px;height:54px;border-radius:12px;border:1px solid var(--line);background:var(--surface);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-family:var(--mono);font-weight:700;color:var(--ink)}
+.card-logo img{width:100%;height:100%;object-fit:contain;padding:8px}
+.card-org{font-family:var(--serif);font-size:1.15rem;font-weight:700;line-height:1.2}
+.card-title{color:var(--ink3);font-size:.85rem;margin-top:2px}
+.card-dates{font-family:var(--mono);font-size:.74rem;color:var(--accent);margin-top:6px;font-weight:600;letter-spacing:.03em}
+.card-dates.approx{color:var(--amber)}
+.card-stats{list-style:none;display:flex;flex-direction:column;gap:9px}
+.card-stats li{font-size:.9rem;color:var(--ink2);line-height:1.5;padding-left:16px;position:relative}
+.card-stats li::before{content:"";position:absolute;left:0;top:7px;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.card-note{margin-top:14px;font-size:.76rem;color:var(--amber);font-family:var(--mono)}
+
+@media(max-width:768px){
+  .chart{padding:16px 16px 8px}
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Career Timeline — Trey Ford</title>
+<meta name="description" content="Three decades of security leadership, board advisory, and research-community work, laid out as one continuous, clickable line.">
+<link rel="canonical" href="https://asktrey.com/career/">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Source+Serif+4:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/advisory/advisory.css">
+<link rel="stylesheet" href="/career/career.css">
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e8815e5780424cc68cb59f4bf6ef34e8"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+<div class="wrap">
+  <div class="crumb"><a href="/">asktrey.com</a> / Career Timeline</div>
+  <header class="adv-header">
+    <div class="adv-label">Track Record</div>
+    <h1>Career Timeline</h1>
+    <p class="adv-sub">Three decades of security leadership, board advisory, and research-community work, laid out as one continuous line. Click any point for the story behind it.</p>
+  </header>
+
+  <div class="legend">
+    <span><i class="swatch sw-primary"></i> Primary role</span>
+    <span><i class="swatch sw-ongoing"></i> Concurrent affiliation / board seat</span>
+    <span><i class="swatch sw-edu"></i> Education &amp; credentials</span>
+  </div>
+
+  <div class="chart">
+    <div class="axis" id="axis"></div>
+    <div class="band">
+      <div class="band-title">Primary roles</div>
+      <div class="lane" id="lane-primary"><div class="lane-grid"></div></div>
+    </div>
+    <div class="band">
+      <div class="band-title">Concurrent &amp; ongoing affiliations</div>
+      <div class="lane" id="lane-ongoing"><div class="lane-grid"></div></div>
+    </div>
+    <div class="band">
+      <div class="band-title">Education &amp; credentials</div>
+      <div class="lane" id="lane-education"><div class="lane-grid"></div></div>
+    </div>
+  </div>
+
+  <div class="footer-links"><a href="/advisory/">Advisory</a><span class="sep">&middot;</span><a href="https://media.asktrey.com">Media</a></div>
+  <footer class="site-footer"><a class="footer-mark" href="/" aria-label="asktrey.com home"><svg viewBox="0 0 220 220" width="18" height="18" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="1.75" y="1.75" width="216.5" height="216.5" rx="40" fill="#ffffff" stroke="#0f172a" stroke-width="3.5"/><text x="110" y="110" font-family="Source Serif 4 ExtraBold, Source Serif 4, Georgia, serif" font-size="92.4" font-weight="800" fill="#0f172a" text-anchor="middle" dominant-baseline="central" letter-spacing="-0.02em">TF.</text></svg></a>&copy; 2026 Trey Ford</footer>
+</div>
+
+<div class="overlay" id="overlay">
+  <div class="card" id="card">
+    <button class="card-close" id="card-close" aria-label="Close">&times;</button>
+    <div class="card-top">
+      <div class="card-logo" id="card-logo"></div>
+      <div>
+        <div class="card-org" id="card-org"></div>
+        <div class="card-title" id="card-title"></div>
+        <div class="card-dates" id="card-dates"></div>
+      </div>
+    </div>
+    <ul class="card-stats" id="card-stats"></ul>
+    <div class="card-note" id="card-note"></div>
+  </div>
+</div>
+
+<script src="/career/career.js"></script>
+</body>
+</html>
