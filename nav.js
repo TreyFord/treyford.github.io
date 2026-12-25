@@ -2,9 +2,10 @@
 // <body> on every page, so the nav only needs editing in one place.
 // Pairs with nav.css (styles) — both load on every page.
 (function () {
-  // Flip to true once /career is public (its noindex is lifted) to add
-  // Career to the top-level nav automatically, no other file needs touching.
-  var CAREER_PUBLISHED = false;
+  // Career is in the top-level nav (visible to anyone browsing the site),
+  // but /career/index.html deliberately still carries noindex,nofollow --
+  // keep it that way: visible to a visitor, excluded from search.
+  var CAREER_PUBLISHED = true;
 
   var ICONS = {
     ciso: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2l6.5 2.5v5c0 4-2.7 7-6.5 8.5-3.8-1.5-6.5-4.5-6.5-8.5v-5L10 2z"/><path d="M7.3 10l2 2 3.4-4"/></svg>',
