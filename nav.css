@@ -32,13 +32,20 @@
 .nav-item:hover .nav-caret,.nav-item.is-open .nav-caret{transform:rotate(180deg)}
 
 .nav-dropdown{
-  position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%) translateY(-6px);
-  width:300px;background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);
-  box-shadow:var(--shadow-hover);padding:8px;
+  /* Touches .nav-item's own box with zero gap (top:100%, no offset) so
+     there's no dead hover zone between the toggle and this box -- the
+     visual gap below lives inside .nav-dropdown-panel's margin instead,
+     which is still part of this (hoverable) box, not outside it. */
+  position:absolute;top:100%;left:50%;transform:translateX(-50%) translateY(-6px);
+  width:300px;padding-top:8px;
   opacity:0;pointer-events:none;transition:opacity .15s ease, transform .15s ease;
 }
 .nav-item:hover .nav-dropdown,.nav-item.is-open .nav-dropdown{
   opacity:1;pointer-events:auto;transform:translateX(-50%) translateY(0);
+}
+.nav-dropdown-panel{
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow-hover);padding:8px;
 }
 .nav-dropdown-link{
   display:flex;align-items:center;gap:12px;padding:10px 10px;border-radius:9px;color:var(--ink);
@@ -68,8 +75,10 @@
     padding:10px 16px 16px;box-shadow:var(--shadow-hover);
   }
   .site-nav.is-mobile-open .nav-dropdown{
-    position:static;transform:none;opacity:1;pointer-events:auto;width:auto;box-shadow:none;border:none;
-    padding:4px 0 4px 12px;display:none;
+    position:static;transform:none;opacity:1;pointer-events:auto;width:auto;padding-top:0;display:none;
+  }
+  .site-nav.is-mobile-open .nav-dropdown-panel{
+    box-shadow:none;border:none;background:none;padding:4px 0 4px 12px;
   }
   .site-nav.is-mobile-open .nav-item.is-open .nav-dropdown{display:block}
 }
