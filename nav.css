@@ -38,10 +38,15 @@
      which is still part of this (hoverable) box, not outside it. */
   position:absolute;top:100%;left:50%;transform:translateX(-50%) translateY(-6px);
   width:300px;padding-top:8px;
-  opacity:0;pointer-events:none;transition:opacity .15s ease, transform .15s ease;
+  opacity:0;visibility:hidden;
+  /* Shows instantly, but holds open for .35s after the cursor leaves --
+     belt-and-suspenders on top of the gap fix above, so a stray wobble
+     off the hit area doesn't close the menu before the cursor settles. */
+  transition:opacity .15s ease, transform .15s ease, visibility 0s linear .35s;
 }
 .nav-item:hover .nav-dropdown,.nav-item.is-open .nav-dropdown{
-  opacity:1;pointer-events:auto;transform:translateX(-50%) translateY(0);
+  opacity:1;visibility:visible;
+  transition:opacity .15s ease, transform .15s ease, visibility 0s linear 0s;
 }
 .nav-dropdown-panel{
   background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);
@@ -75,7 +80,7 @@
     padding:10px 16px 16px;box-shadow:var(--shadow-hover);
   }
   .site-nav.is-mobile-open .nav-dropdown{
-    position:static;transform:none;opacity:1;pointer-events:auto;width:auto;padding-top:0;display:none;
+    position:static;transform:none;opacity:1;visibility:visible;width:auto;padding-top:0;display:none;
   }
   .site-nav.is-mobile-open .nav-dropdown-panel{
     box-shadow:none;border:none;background:none;padding:4px 0 4px 12px;
