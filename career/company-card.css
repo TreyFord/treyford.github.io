@@ -1,0 +1,12 @@
+/* Small "company card" chips (logo + org + date range), rendered by
+   company-card.js next to proof points on the advisory pages. Relies on
+   the CSS custom properties defined in /advisory/advisory.css's :root
+   (--line, --surface, --ink2, --ink3, --sans, --mono, --radius). */
+[data-company-cards]{display:inline-flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.company-card{display:inline-flex;align-items:center;gap:8px;padding:6px 10px 6px 6px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
+.company-card-chip{width:26px;height:26px;border-radius:7px;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;flex-shrink:0;overflow:hidden}
+.company-card-chip img{width:100%;height:100%;object-fit:contain;padding:3px}
+.company-card-chip.initials{font-family:var(--mono);font-size:0.7rem;font-weight:700;color:var(--ink3)}
+.company-card-text{display:flex;flex-direction:column;line-height:1.2}
+.company-card-name{font-family:var(--sans);font-size:0.78rem;font-weight:600;color:var(--ink2)}
+.company-card-dates{font-family:var(--mono);font-size:0.68rem;color:var(--ink3)}
