@@ -26,9 +26,15 @@
 }
 .nav-link:hover{background:var(--accent-soft);color:var(--accent-hover)}
 
-.nav-item{position:relative}
-.nav-item > .nav-link{display:flex;align-items:center;gap:5px;cursor:pointer}
-.nav-caret{width:9px;height:9px;transition:transform .15s ease;flex-shrink:0}
+.nav-item{position:relative;display:flex;align-items:center}
+.nav-item .nav-link{padding-right:6px}
+.nav-caret-btn{
+  display:flex;align-items:center;justify-content:center;
+  background:none;border:none;cursor:pointer;color:var(--ink2);
+  padding:8px 10px 8px 2px;margin:0;border-radius:8px;font:inherit;
+}
+.nav-caret-btn:hover{background:var(--accent-soft);color:var(--accent-hover)}
+.nav-caret{width:9px;height:9px;transition:transform .15s ease;flex-shrink:0;pointer-events:none}
 .nav-item:hover .nav-caret,.nav-item.is-open .nav-caret{transform:rotate(180deg)}
 
 .nav-dropdown{

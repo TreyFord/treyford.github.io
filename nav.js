@@ -51,9 +51,10 @@
           '<div class="nav-links">' +
             '<a class="nav-link" href="/">Home</a>' +
             '<div class="nav-item">' +
-              '<span class="nav-link nav-advisory-toggle">Advisory' +
+              '<a class="nav-link" href="/advisory/">Advisory</a>' +
+              '<button type="button" class="nav-caret-btn" aria-label="Show advisory menu" aria-expanded="false">' +
                 '<svg class="nav-caret" viewBox="0 0 10 10"><path d="M1 3l4 4 4-4" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
-              '</span>' +
+              '</button>' +
               '<div class="nav-dropdown"><div class="nav-dropdown-panel">' + dropdownLinksHTML() + '</div></div>' +
             '</div>' +
             careerLink +
@@ -65,21 +66,27 @@
     );
 
     var item = nav.querySelector(".nav-item");
-    var toggle = nav.querySelector(".nav-advisory-toggle");
+    var toggle = nav.querySelector(".nav-caret-btn");
     var burger = nav.querySelector(".nav-burger");
 
     toggle.addEventListener("click", function (e) {
       e.stopPropagation();
-      item.classList.toggle("is-open");
+      e.preventDefault();
+      var open = item.classList.toggle("is-open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
     });
     burger.addEventListener("click", function () {
       nav.classList.toggle("is-mobile-open");
     });
     document.addEventListener("click", function () {
       item.classList.remove("is-open");
+      toggle.setAttribute("aria-expanded", "false");
     });
     document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape") item.classList.remove("is-open");
+      if (e.key === "Escape") {
+        item.classList.remove("is-open");
+        toggle.setAttribute("aria-expanded", "false");
+      }
     });
 
     document.body.insertBefore(nav, document.body.firstChild);
