@@ -47,7 +47,7 @@
     var nav = el(
       '<nav class="site-nav">' +
         '<div class="nav-wrap">' +
-          '<a class="nav-mark" href="/">Trey Ford<span class="dot">.</span></a>' +
+          '<a class="nav-mark" href="/">Trey Ford</a>' +
           '<div class="nav-links">' +
             '<a class="nav-link" href="/">Home</a>' +
             '<div class="nav-item">' +
