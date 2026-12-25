@@ -22,7 +22,7 @@ window.CAREER_DATA = (function(){
      stats:["GM of the McAfee SECURE vulnerability management platform for the SaaS business unit","Maintained trustmark security standard.","Achieved and maintained PCI ASV (approved scanning vendor) endorsement.","First product manager over the business; led a global team of 75+ across marketing, sales, and development"]},
     {org:"Zynga", title:"Manager, Security Response", start:2010.75, end:2012.17, confirmed:true, logo:"icons/zynga.png",
      stats:["Managed CSIRT, Forensics, Abuse, and eCrime teams (~25 people)","Zynga doubled headcount and expanded internationally during this period, as Amazon's top EC2 user","Led incident and abuse investigations in partnership with Facebook’s security team.","Supported audit and compliance preparation and readiness and through the IPO."]},
-    {org:"Black Hat", title:"General Manager", start:2012.17, end:2014.0, confirmed:true, logo:"icons/blackhat.png",
+    {org:"Black Hat", id:"blackhat-gm", title:"General Manager", start:2012.17, end:2014.0, confirmed:true, logo:"icons/blackhat.png",
      stats:["Led design, organization, and execution for Black Hat USA, Europe, and Abu Dhabi","Planned and executed 20+ events in 6 countries, including speaker and dignitary protection","Core team of 12, plus 80+ onsite personnel, and 100 volunteers for the USA event","Chaired the 22-seat review board recruiting and programming research globally","Led selection, negotiation, and delivery of Black Hat trainings.","Hosted the Q&A with NSA Director Gen. Keith Alexander at Black Hat USA 2013","Spoke at Black Hat multiple times across this tenure."]},
     {org:"Rapid7", title:"Global Security Strategist", start:2014.0, end:2016.17, confirmed:true, logo:"icons/rapid7.png",
      stats:["Company spokesperson — keynotes and briefings at major industry events","Delivered the capstone keynotes at SecTor 2015 and BSides London 2014","Launched C4SR (center for security research) advocating for researcher protections, providing legislative support and hands-on trainings for USSS, NSA, DHS, WH-NSC, DoJ, and others.","Rapid7 exited via IPO"]},
@@ -41,7 +41,7 @@ window.CAREER_DATA = (function(){
   const ongoing = [
     {org:"Bugcrowd Advisory Board", title:"Board seat, pre-employment", start:2013.92, end:2024.75, confirmed:true, logo:"icons/bugcrowd.png",
      stats:["Advisory board seat for ~12 years prior to joining full time","Supported Founder and executive team across several transitions and launches","Supported messaging and public policy in other roles (Black Hat, Rapid7) advocating for research and disclosure protections in the US and Globally."]},
-    {org:"Black Hat", title:"Advisory Board · CISO Summit · Innovation Spotlight", start:2014.0, end:"present", confirmed:true, logo:"icons/blackhat.png",
+    {org:"Black Hat", id:"blackhat-board", title:"Advisory Board · CISO Summit · Innovation Spotlight", start:2014.0, end:"present", confirmed:true, logo:"icons/blackhat.png",
      stats:["Global Review Board member since stepping down as GM","Program committee support for the CISO Summit (frequent speaker and panelist)","Innovation Spotlight Competition Judge","Black Hat speaker coach: supported speaking teams, shaped positioning and delivery","Frequent speaker and panelist at Black Hat events, globally"]},
     {org:"(ISC)²", title:"North American Advisory Board", start:2014.08, end:2019.0, confirmed:true, logo:"icons/isc2.png",
      stats:["North American Advisory Board member"]},

@@ -10,13 +10,20 @@
   function fmtYear(v) { return v === "present" ? "Present" : Math.floor(v); }
   function dateLabel(entry) { return fmtYear(entry.start) + "\u2013" + fmtYear(entry.end); }
 
-  function findEntry(org) {
+  // Looks up by `id` first (needed where one org has more than one entry,
+  // e.g. Black Hat as a GM role vs. Black Hat as an ongoing board seat --
+  // same org name, different stint), falling back to a plain org-name match.
+  function findEntry(key) {
     var data = window.CAREER_DATA;
     if (!data) return null;
     var pools = [data.primary, data.ongoing, data.education];
     for (var i = 0; i < pools.length; i++) {
-      var hit = pools[i].find(function (e) { return e.org === org; });
+      var hit = pools[i].find(function (e) { return e.id === key; });
       if (hit) return hit;
+    }
+    for (var j = 0; j < pools.length; j++) {
+      var hit2 = pools[j].find(function (e) { return e.org === key; });
+      if (hit2) return hit2;
     }
     return null;
   }
