@@ -1,12 +1,78 @@
-/* Small "company card" chips (logo + org + date range), rendered by
-   company-card.js next to proof points on the advisory pages. Relies on
-   the CSS custom properties defined in /advisory/advisory.css's :root
-   (--line, --surface, --ink2, --ink3, --sans, --mono, --radius). */
+/* "Company card" icons rendered by company-card.js next to proof points on
+   the advisory pages. Default state shows only the logo icon; hovering or
+   clicking/tapping reveals the full card (org, role, dates, stats). Relies
+   on the CSS custom properties defined in /advisory/advisory.css's :root
+   (--line, --surface, --bg, --ink, --ink2, --ink3, --sans, --mono, --shadow). */
+
 [data-company-cards]{display:inline-flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.company-card{display:inline-flex;align-items:center;gap:8px;padding:6px 10px 6px 6px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
-.company-card-chip{width:26px;height:26px;border-radius:7px;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;flex-shrink:0;overflow:hidden}
-.company-card-chip img{width:100%;height:100%;object-fit:contain;padding:3px}
-.company-card-chip.initials{font-family:var(--mono);font-size:0.7rem;font-weight:700;color:var(--ink3)}
-.company-card-text{display:flex;flex-direction:column;line-height:1.2}
-.company-card-name{font-family:var(--sans);font-size:0.78rem;font-weight:600;color:var(--ink2)}
-.company-card-dates{font-family:var(--mono);font-size:0.68rem;color:var(--ink3)}
+
+.company-card{
+  position:relative;
+  display:inline-flex;
+  cursor:pointer;
+  border-radius:9px;
+}
+.company-card:focus{outline:none}
+.company-card:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+.company-card-chip{
+  width:32px;height:32px;border-radius:9px;background:#fff;
+  border:1px solid var(--line);display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;overflow:hidden;transition:border-color .15s ease, box-shadow .15s ease;
+}
+.company-card-chip img{width:100%;height:100%;object-fit:contain;padding:4px}
+.company-card-chip.initials{font-family:var(--mono);font-size:0.72rem;font-weight:700;color:var(--ink3)}
+.company-card:hover .company-card-chip,
+.company-card.is-open .company-card-chip,
+.company-card:focus-visible .company-card-chip{
+  border-color:var(--line-strong, var(--ink3));
+  box-shadow:var(--shadow, 0 2px 8px rgba(0,0,0,.08));
+}
+
+/* The baseball card itself: hidden until the chip is hovered, focused, or
+   tapped open. */
+.company-card-popover{
+  position:absolute;
+  left:0;top:calc(100% + 8px);
+  width:252px;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius, 10px);
+  box-shadow:var(--shadow, 0 8px 24px rgba(0,0,0,.12));
+  padding:12px 14px;
+  z-index:20;
+  opacity:0;
+  transform:translateY(-4px);
+  pointer-events:none;
+  transition:opacity .15s ease, transform .15s ease;
+}
+.company-card:hover .company-card-popover,
+.company-card:focus-visible .company-card-popover,
+.company-card.is-open .company-card-popover{
+  opacity:1;
+  transform:translateY(0);
+  pointer-events:auto;
+}
+
+.company-card-popover-head{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.company-card-popover-head .company-card-chip{width:28px;height:28px;border-radius:7px}
+.company-card-popover-name{display:block;font-family:var(--sans);font-size:0.85rem;font-weight:700;color:var(--ink)}
+.company-card-popover-dates{display:block;font-family:var(--mono);font-size:0.68rem;color:var(--ink3);margin-top:1px}
+.company-card-popover-title{font-family:var(--sans);font-size:0.76rem;color:var(--ink2);margin-bottom:8px;line-height:1.35}
+.company-card-popover-stats{margin:0;padding-left:16px;list-style:disc}
+.company-card-popover-stats li{font-family:var(--sans);font-size:0.72rem;color:var(--ink3);line-height:1.4;margin-bottom:4px}
+.company-card-popover-stats li:last-child{margin-bottom:0}
+.company-card-popover-link{
+  display:inline-block;margin-top:8px;font-family:var(--mono);font-size:0.68rem;
+  color:var(--accent);text-decoration:none;border-top:1px solid var(--line);padding-top:8px;width:100%;
+}
+.company-card-popover-link:hover{text-decoration:underline}
+
+@media (max-width:480px){
+  .company-card-popover{
+    position:fixed;
+    left:16px;right:16px;top:auto;
+    width:auto;
+    margin-top:0;
+  }
+}
