@@ -33,7 +33,11 @@
    tapped open. */
 .company-card-popover{
   position:absolute;
-  left:0;top:calc(100% + 8px);
+  /* Right-aligned by default: the icon column sits at the proof-item's
+     right edge (advisory.css's .proof-item is a flex row, text then
+     icons), so opening toward the left keeps the card inside the content
+     column instead of overflowing past the viewport's right edge. */
+  right:0;left:auto;top:calc(100% + 8px);
   width:252px;
   background:var(--surface);
   border:1px solid var(--line);
