@@ -73,10 +73,20 @@
 .company-card-popover-link:hover{text-decoration:underline}
 
 @media (max-width:480px){
+  /* A chip-anchored popover can land off the visible viewport on narrow
+     screens with nothing to reposition it, so on mobile it becomes a
+     bottom sheet instead: fixed to the viewport, not the chip. */
   .company-card-popover{
     position:fixed;
-    left:16px;right:16px;top:auto;
+    left:16px;right:16px;bottom:16px;top:auto;
     width:auto;
-    margin-top:0;
+    max-height:60vh;
+    overflow-y:auto;
+    transform:translateY(12px);
+  }
+  .company-card:hover .company-card-popover,
+  .company-card:focus-visible .company-card-popover,
+  .company-card.is-open .company-card-popover{
+    transform:translateY(0);
   }
 }
