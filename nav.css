@@ -1,0 +1,76 @@
+/* Shared site navigation — built once (nav.js) and loaded on every page.
+   Relies on the CSS custom properties defined in each page's own :root
+   (--bg, --surface, --line, --line-strong, --ink, --ink2, --ink3, --accent,
+   --accent-hover, --accent-soft, --sans, --serif, --mono, --radius, --shadow,
+   --shadow-hover) — same palette on every page, so no redefinition here. */
+
+.site-nav{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(8px);
+  -webkit-backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.site-nav .nav-wrap{
+  max-width:900px;margin:0 auto;padding:0 28px;
+  display:flex;align-items:center;justify-content:space-between;height:60px;
+}
+.nav-mark{
+  font-family:var(--serif);font-style:italic;font-weight:700;font-size:1.15rem;color:var(--ink);
+  display:flex;align-items:center;gap:2px;
+}
+.nav-mark .dot{color:var(--accent);font-style:normal}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-link{
+  font-family:var(--sans);font-size:0.92rem;font-weight:500;color:var(--ink2);
+  padding:8px 14px;border-radius:8px;transition:background .15s ease,color .15s ease;
+}
+.nav-link:hover{background:var(--accent-soft);color:var(--accent-hover)}
+
+.nav-item{position:relative}
+.nav-item > .nav-link{display:flex;align-items:center;gap:5px;cursor:pointer}
+.nav-caret{width:9px;height:9px;transition:transform .15s ease;flex-shrink:0}
+.nav-item:hover .nav-caret,.nav-item.is-open .nav-caret{transform:rotate(180deg)}
+
+.nav-dropdown{
+  position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%) translateY(-6px);
+  width:300px;background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow-hover);padding:8px;
+  opacity:0;pointer-events:none;transition:opacity .15s ease, transform .15s ease;
+}
+.nav-item:hover .nav-dropdown,.nav-item.is-open .nav-dropdown{
+  opacity:1;pointer-events:auto;transform:translateX(-50%) translateY(0);
+}
+.nav-dropdown-link{
+  display:flex;align-items:center;gap:12px;padding:10px 10px;border-radius:9px;color:var(--ink);
+}
+.nav-dropdown-link:hover{background:var(--accent-soft);color:var(--ink)}
+.nav-dropdown-icon{
+  width:32px;height:32px;border-radius:8px;background:var(--surface);border:1px solid var(--line);
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--accent);
+}
+.nav-dropdown-icon svg{width:17px;height:17px}
+.nav-dropdown-text{display:flex;flex-direction:column}
+.nav-dropdown-title{font-size:0.88rem;font-weight:600}
+.nav-dropdown-sub{font-family:var(--mono);font-size:0.68rem;color:var(--ink3);margin-top:1px}
+
+.nav-burger{display:none;width:38px;height:38px;border-radius:8px;border:1px solid var(--line);background:var(--surface);cursor:pointer;align-items:center;justify-content:center;padding:0}
+.nav-burger span{display:block;width:16px;height:1.6px;background:var(--ink2);position:relative}
+.nav-burger span::before,.nav-burger span::after{content:"";position:absolute;left:0;width:16px;height:1.6px;background:var(--ink2)}
+.nav-burger span::before{top:-5px}
+.nav-burger span::after{top:5px}
+
+@media (max-width:760px){
+  .nav-links{display:none}
+  .nav-burger{display:flex}
+  .site-nav.is-mobile-open .nav-links{
+    display:flex;flex-direction:column;align-items:stretch;gap:2px;
+    position:absolute;top:60px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);
+    padding:10px 16px 16px;box-shadow:var(--shadow-hover);
+  }
+  .site-nav.is-mobile-open .nav-dropdown{
+    position:static;transform:none;opacity:1;pointer-events:auto;width:auto;box-shadow:none;border:none;
+    padding:4px 0 4px 12px;display:none;
+  }
+  .site-nav.is-mobile-open .nav-item.is-open .nav-dropdown{display:block}
+}

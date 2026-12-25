@@ -67,9 +67,15 @@ a:hover{color:var(--accent-hover)}
 .side-label{display:inline-block;font-family:var(--mono);font-size:0.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:20px 0 10px;padding-bottom:4px;border-bottom:2px solid var(--accent)}
 .side-label:first-child{margin-top:0}
 .line-links{display:flex;flex-direction:column;gap:10px}
-.line-links a{font-size:1rem;font-weight:600;color:var(--ink);padding:14px 18px;border:1px solid var(--line);border-radius:var(--radius);transition:all .15s}
+.line-links a{display:flex;align-items:flex-start;gap:14px;font-size:1rem;font-weight:600;color:var(--ink);padding:14px 18px;border:1px solid var(--line);border-radius:var(--radius);transition:all .15s}
 .line-links a:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
-.line-links a span{display:block;font-family:var(--mono);font-weight:400;font-size:0.82rem;color:var(--ink3);margin-top:3px}
+.line-links a span span{display:block;font-family:var(--mono);font-weight:400;font-size:0.82rem;color:var(--ink3);margin-top:3px}
+.line-link-icon{
+  width:34px;height:34px;border-radius:9px;background:var(--surface);border:1px solid var(--line);
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--accent);margin-top:1px;
+}
+.line-link-icon svg{width:18px;height:18px}
+.line-link-text{flex:1;min-width:0}
 
 .site-footer{padding:16px 0 72px;color:var(--ink3);font-size:0.8rem;font-family:var(--mono);letter-spacing:.04em;text-align:center;border-top:1px solid var(--line)}
 .footer-mark{display:inline-block;vertical-align:middle;margin-right:8px;color:var(--ink3)}

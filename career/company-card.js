@@ -13,9 +13,13 @@
 // cards reuse its data without exposing or pointing at it. (Revisit once
 // /career goes public — see the comment on CARD_LINKS_TO_CAREER below.)
 (function () {
-  // Flip this on, once /career is public, to add a "Full career ->" link
-  // at the bottom of each popover pointing at /career/.
-  var CARD_LINKS_TO_CAREER = false;
+  // Adds a "Full career ->" link at the bottom of each popover, pointing
+  // at /career/. /career still carries noindex,nofollow (not meant to be
+  // publicly discoverable yet), so this is a deliberate, explicit inbound
+  // link from already-public advisory pages -- not something search
+  // engines will pick up, but a visitor who opens a card and clicks
+  // through can reach it starting now.
+  var CARD_LINKS_TO_CAREER = true;
 
   var MAX_STATS = 2;
   var STAT_CHAR_LIMIT = 110;
