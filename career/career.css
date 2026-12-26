@@ -29,8 +29,8 @@
 .spark-line::after{right:-1px}
 .spark.primary .spark-line::before,.spark.primary .spark-line::after{background:var(--accent)}
 .spark.edu .spark-line::before,.spark.edu .spark-line::after{background:var(--violet)}
-.spark.primary .spark-line.forever::after{border-left-color:var(--accent)}
-.spark.edu .spark-line.forever::after{border-left-color:var(--violet)}
+.spark.primary .spark-line.forever::after{background:none;border-left-color:var(--accent)}
+.spark.edu .spark-line.forever::after{background:none;border-left-color:var(--violet)}
 .spark.fade-left .spark-line{background:linear-gradient(90deg,transparent,var(--teal) 55%)}
 
 /* Ongoing/perpetual: an arrowhead instead of an end-tick, so it reads as open-ended. */

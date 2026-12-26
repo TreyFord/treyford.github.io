@@ -34,8 +34,8 @@ window.CAREER_DATA = (function(){
      stats:["100+ acquisition cyber & technology risk diligences, partnering alongside the core deal team","Advised CISOs on security program, supported P&L and risk management plans, and Board Briefings.","Partnered with Corporate Directors and Audit Committees interpreting cyber risk briefings and decisions.","Quarterbacked simultaneous incident response across multiple portfolio companies","Guided over 50+ CISO transitions, both directions, across the portfolio"]},
     {org:"Independent Strategic Advisor", title:"Advisory", start:2023.75, end:2024.75, confirmed:true, logo:null, initials:"IA",
      stats:["Fractional CISO and advisory work.","Confidential CISO advisor to some discerning and visible corporate clients.","Named engagement: Deepwatch CISO, Mar–Aug 2024","Supported cyber M&A diligence and integration for an AI SaaS company's acquisition"]},
-    {org:"Bugcrowd", title:"Chief Strategy & Trust Officer", start:2024.75, end:2027.0, confirmed:true, logo:"icons/bugcrowd.png",
-     stats:["Oversaw PenTest, Red Team, Triage, HackerOps, Support, Live Hacking Events, Escalations & Appeals","Sponsoring executive and ISSO for Bugcrowd's FedRAMP (Rev 5) Moderate authorization","Series E-backed platform serving 1,200+ customers including OpenAI, Google, Meta, and T-Mobile"]},
+    {org:"Bugcrowd", title:"Chief Strategy & Trust Officer", start:2024.75, end:"present", confirmed:true, logo:"icons/bugcrowd.png",
+     stats:["Oversees PenTest, Red Team, Triage, HackerOps, Support, Live Hacking Events, Escalations & Appeals","Sponsoring executive and ISSO for Bugcrowd's FedRAMP (Rev 5) Moderate authorization","Series E-backed platform serving 1,200+ customers including OpenAI, Google, Meta, and T-Mobile"]},
   ];
 
   const ongoing = [
