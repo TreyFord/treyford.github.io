@@ -59,9 +59,9 @@
 .spark.edu .spark-chip.initials{color:var(--violet)}
 .spark.edu.fade-left .spark-line{background:linear-gradient(90deg,transparent,var(--violet) 55%)}
 
-.overlay{position:fixed;inset:0;background:rgba(15,23,42,.55);display:flex;align-items:center;justify-content:center;padding:24px;z-index:50;opacity:0;pointer-events:none;transition:opacity .15s}
+.overlay{position:fixed;inset:0;background:rgba(15,23,42,.55);display:flex;align-items:center;justify-content:center;padding:24px;z-index:1000;opacity:0;pointer-events:none;transition:opacity .15s}
 .overlay.open{opacity:1;pointer-events:auto}
-.card{background:#fff;border-radius:18px;max-width:420px;width:100%;padding:28px 28px 24px;box-shadow:0 24px 60px rgba(2,6,23,.3);position:relative;border:1px solid var(--line-strong);transform:translateY(8px) scale(.98);transition:transform .15s}
+.card{background:#fff;border-radius:18px;max-width:420px;width:100%;max-height:calc(100vh - 40px);max-height:calc(100dvh - 40px);overflow-y:auto;padding:28px 28px 24px;box-shadow:0 24px 60px rgba(2,6,23,.3);position:relative;border:1px solid var(--line-strong);transform:translateY(8px) scale(.98);transition:transform .15s}
 .overlay.open .card{transform:translateY(0) scale(1)}
 .card-close{position:absolute;top:14px;right:14px;width:28px;height:28px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:1rem;color:var(--ink3);display:flex;align-items:center;justify-content:center}
 .card-close:hover{color:var(--ink);border-color:var(--line-strong)}
