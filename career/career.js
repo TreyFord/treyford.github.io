@@ -72,7 +72,7 @@ function renderBar(item, row, laneEl, bandKind, rowH, rowGap){
 
   const line = document.createElement("div");
   line.className = "spark-line"
-    + (bandKind === "ongoing" && item.end === "present" ? " forever" : "")
+    + (item.end === "present" ? " forever" : "")
     + (item.softEnd ? " soft-right" : "")
     + (item.softStart ? " soft-left" : "");
   bar.appendChild(line);
