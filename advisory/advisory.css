@@ -85,7 +85,31 @@ a.footer-mark:hover{color:var(--ink)}
 .footer-links a:hover{color:var(--accent)}
 .footer-links .sep{margin:0 10px;color:var(--line-strong)}
 
+.two-up{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.eng-card p.eng-get{margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+.trigger-list a{text-decoration:underline;text-underline-offset:2px}
+.section p+.trigger-list{margin-top:16px}
+.section p.after-list{margin-top:18px}
+.adv-note{margin-top:20px;color:var(--ink2);font-size:1.02rem}
+.adv-note a{font-weight:600}
+.feature-line{display:flex;gap:22px;align-items:flex-start;padding:30px;border:1.5px solid var(--accent);border-radius:16px;background:var(--accent-soft);color:var(--ink);transition:box-shadow .15s}
+.feature-line:hover{color:var(--ink);box-shadow:var(--shadow-hover)}
+.feature-icon{width:58px;height:58px;border-radius:14px;background:#fff;border:1px solid var(--line-strong);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--accent)}
+.feature-icon svg{width:32px;height:32px}
+.feature-body{display:flex;flex-direction:column;gap:10px;min-width:0}
+.feature-name,.feature-steps{font-family:var(--mono);font-size:0.76rem;font-weight:700;letter-spacing:.08em;color:var(--accent)}
+.feature-title{font-family:var(--serif);font-size:1.6rem;font-weight:700;letter-spacing:-.01em;line-height:1.22}
+.feature-text{color:var(--ink2);font-size:1.02rem;line-height:1.65}
+.other-lines .line-links a{display:block}
+.other-lines .line-links a>span{display:block;font-family:var(--mono);font-weight:400;font-size:0.82rem;color:var(--ink3);margin-top:3px}
+.proof-item p{flex:1}
+.feature-title,.adv-header h1{text-wrap:balance}
+.also-label{font-family:var(--mono);font-size:0.76rem;font-weight:700;letter-spacing:.08em;color:var(--ink3);margin:34px 0 14px}
+
 @media(max-width:600px){
+  .two-up{grid-template-columns:1fr}
+  .feature-line{flex-direction:column;padding:22px}
+  .feature-title{font-size:1.35rem}
   .adv-header h1{font-size:1.7rem}
   .section{padding:34px 0}
 }

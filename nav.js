@@ -8,6 +8,7 @@
   var CAREER_PUBLISHED = true;
 
   var ICONS = {
+    transition: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="4" cy="4.6" r="2"/><circle cx="16" cy="4.6" r="2"/><path d="M4 9.2v8M16 9.2v8M4 10.6h2.8M16 10.6h-2.8"/><rect x="6.8" y="9" width="6.4" height="3.2" rx="1.6"/></svg>',
     ciso: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2l6.5 2.5v5c0 4-2.7 7-6.5 8.5-3.8-1.5-6.5-4.5-6.5-8.5v-5L10 2z"/><path d="M7.3 10l2 2 3.4-4"/></svg>',
     ma: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M16.5 16.5L13 13"/></svg>',
     vendor: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.5"/><path d="M13.2 6.8l-2 4.4-4.4 2 2-4.4z"/></svg>',
@@ -17,7 +18,8 @@
   };
 
   var LINE_CARDS = [
-    {href:"/advisory/ciso-advisory/", icon:ICONS.ciso, title:"CISO Advisory", sub:"fractional / interim / transition"},
+    {href:"/advisory/ciso-transition/", icon:ICONS.transition, title:"CISO Transition", sub:"capture, hold, choose, land"},
+    {href:"/advisory/ciso-advisory/", icon:ICONS.ciso, title:"CISO Advisory", sub:"fractional / interim / deputy"},
     {href:"/advisory/ma-diligence/", icon:ICONS.ma, title:"M&A Diligence", sub:"cyber risk in the deal"},
     {href:"/advisory/vendor-gtm/", icon:ICONS.vendor, title:"Vendor GTM", sub:"speak CISO, sell to CISOs"},
     {href:"/advisory/board-crisis/", icon:ICONS.board, title:"Board & Crisis", sub:"executive communications"},
