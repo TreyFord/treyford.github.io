@@ -22,7 +22,7 @@
     {href:"/advisory/ciso-advisory/", icon:ICONS.ciso, title:"CISO Advisory", sub:"fractional / interim / deputy"},
     {href:"/advisory/ma-diligence/", icon:ICONS.ma, title:"M&A Diligence", sub:"cyber risk in the deal"},
     {href:"/advisory/vendor-gtm/", icon:ICONS.vendor, title:"Vendor GTM", sub:"speak CISO, sell to CISOs"},
-    {href:"/advisory/board-crisis/", icon:ICONS.board, title:"Board & Crisis", sub:"executive communications"},
+    {href:"/advisory/board-crisis/", icon:ICONS.board, title:"Board Advisory", sub:"cyber risk & CISO search"},
     {href:"/advisory/thought-leadership/", icon:ICONS.thought, title:"Thought Leadership", sub:"media & speaking"}
   ];
 
