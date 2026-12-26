@@ -104,6 +104,7 @@ a.footer-mark:hover{color:var(--ink)}
 .other-lines .line-links a>span{display:block;font-family:var(--mono);font-weight:400;font-size:0.82rem;color:var(--ink3);margin-top:3px}
 .proof-item p{flex:1}
 .feature-title,.adv-header h1{text-wrap:balance}
+.section p.hub-intro{margin-top:30px}
 .also-label{font-family:var(--mono);font-size:0.76rem;font-weight:700;letter-spacing:.08em;color:var(--ink3);margin:34px 0 14px}
 
 @media(max-width:600px){
