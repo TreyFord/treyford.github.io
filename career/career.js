@@ -220,7 +220,53 @@ function openCard(item){
     });
   }
   cardNote.textContent = item.note || "";
+  showActivity(item);
   overlay.classList.add("open");
+}
+
+// Year-by-year list with links (e.g. Black Hat talks). Shows the snapshot from
+// company-data.js right away, then swaps in the maintained list once it loads.
+const activityCache = {};
+let openItem = null;
+function showActivity(item){
+  openItem = item;
+  const old = document.getElementById("card-activity");
+  if(old) old.remove();
+  const a = item.activity;
+  if(!a) return;
+  const box = document.createElement("div");
+  box.id = "card-activity"; box.className = "card-activity";
+  cardStats.after(box);
+  renderActivity(box, a.title, activityCache[a.src] || a.years);
+  if(!a.src || activityCache[a.src]) return;
+  fetch(a.src).then(r => { if(!r.ok) throw new Error(r.status); return r.json(); }).then(data => {
+    if(!Array.isArray(data.years) || !data.years.length) return;
+    if(openItem === item) renderActivity(box, a.title, data.years);
+    activityCache[a.src] = data.years;
+  }).catch(() => {});
+}
+function renderActivity(box, title, years){
+  const frag = document.createDocumentFragment();
+  const h = document.createElement("h3");
+  h.textContent = title;
+  frag.appendChild(h);
+  years.forEach(y => {
+    const row = document.createElement("div"); row.className = "act-year";
+    const label = document.createElement("span"); label.className = "act-label"; label.textContent = y.year;
+    const ul = document.createElement("ul");
+    y.items.forEach(t => {
+      const li = document.createElement("li");
+      const safe = /^https:\/\//.test(t.url || "");
+      const el = document.createElement(safe ? "a" : "span");
+      el.textContent = t.what;
+      if(safe){ el.href = t.url; el.target = "_blank"; el.rel = "noopener"; }
+      li.appendChild(el);
+      if(t.role){ const r = document.createElement("small"); r.textContent = t.role; li.appendChild(r); }
+      ul.appendChild(li);
+    });
+    row.append(label, ul); frag.appendChild(row);
+  });
+  box.replaceChildren(frag);
 }
 document.getElementById("card-close").addEventListener("click", () => overlay.classList.remove("open"));
 overlay.addEventListener("click", (e) => { if(e.target === overlay) overlay.classList.remove("open"); });
