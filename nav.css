@@ -92,4 +92,7 @@
     box-shadow:none;border:none;background:none;padding:4px 0 4px 12px;
   }
   .site-nav.is-mobile-open .nav-item.is-open .nav-dropdown{display:block}
+  /* .nav-item is a flex row; wrap it so the now-static submenu drops below the label */
+  .site-nav.is-mobile-open .nav-item{flex-wrap:wrap}
+  .site-nav.is-mobile-open .nav-item .nav-dropdown{flex:0 0 100%}
 }
