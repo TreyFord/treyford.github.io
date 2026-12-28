@@ -59,6 +59,7 @@
               '</button>' +
               '<div class="nav-dropdown"><div class="nav-dropdown-panel">' + dropdownLinksHTML() + '</div></div>' +
             '</div>' +
+            '<a class="nav-link" href="/why-me/">Why Me</a>' +
             careerLink +
             '<a class="nav-link" href="https://media.asktrey.com" target="_blank" rel="noopener">Media</a>' +
           '</div>' +

@@ -107,7 +107,27 @@ a.footer-mark:hover{color:var(--ink)}
 .section p.hub-intro{margin-top:30px}
 .also-label{font-family:var(--mono);font-size:0.76rem;font-weight:700;letter-spacing:.08em;color:var(--ink3);margin:34px 0 14px}
 
+.why-table{width:100%;border-collapse:collapse;margin:22px 0;font-size:0.96rem;line-height:1.6}
+.why-table thead th{font-family:var(--mono);font-size:0.76rem;font-weight:700;letter-spacing:.06em;text-align:left;color:var(--ink3);padding:0 16px 10px 0;border-bottom:2px solid var(--accent)}
+.why-table tbody th{text-align:left;vertical-align:top;font-weight:700;color:var(--accent);padding:16px 16px 16px 0;width:19%}
+.why-table td{vertical-align:top;color:var(--ink2);padding:16px 16px 16px 0}
+.why-table td:last-child{width:32%;color:var(--ink);font-weight:500;padding-right:0}
+.why-table tbody tr{border-bottom:1px solid var(--line)}
+.ask-list{margin:16px 0;padding-left:26px;color:var(--ink);font-weight:500;max-width:62ch}
+.ask-list li{padding:5px 0 5px 4px}
+.ask-list li::marker{color:var(--accent);font-weight:700}
+.section .trigger-list+p,.section .why-table+p{margin-top:18px}
+.section p+.cta-row{margin-top:22px}
+.section-major h2{font-size:1.8rem;line-height:1.25;text-wrap:balance}
+.footnote{padding:0 0 32px;color:var(--ink3);font-size:0.88rem;line-height:1.65;max-width:72ch}
+sup{line-height:0}
+
 @media(max-width:600px){
+  .why-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .why-table tbody,.why-table tr,.why-table tbody th,.why-table td,.why-table td:last-child{display:block;width:auto;padding:0}
+  .why-table tbody tr{padding:16px 0}
+  .why-table td{margin-top:8px}
+  .why-table td::before{content:attr(data-label);display:block;font-family:var(--mono);font-size:0.72rem;font-weight:700;color:var(--ink3)}
   .two-up{grid-template-columns:1fr}
   .feature-line{flex-direction:column;padding:22px}
   .feature-title{font-size:1.35rem}
