@@ -6,7 +6,7 @@ This is Trey Ford's personal profile page (asktrey.com) — a single-page bio an
 
 ## Background
 
-Cybersecurity executive and strategic advisor with two decades across offensive and defensive security leadership, including roles at Deepwatch, Vista Equity Partners, Salesforce (Heroku), Rapid7, and Black Hat, where he served as General Manager running the Black Hat events worldwide.
+Cybersecurity executive and strategic advisor with two decades across offensive and defensive security leadership, including roles at Vista Equity Partners, Salesforce (Heroku), Rapid7, and Black Hat, where he served as General Manager running the Black Hat events worldwide.
 
 ## Roles & Affiliations
 
