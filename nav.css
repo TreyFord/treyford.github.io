@@ -84,6 +84,7 @@
     display:flex;flex-direction:column;align-items:stretch;gap:2px;
     position:absolute;top:60px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);
     padding:10px 16px 16px;box-shadow:var(--shadow-hover);
+    max-height:calc(100vh - 60px);max-height:calc(100dvh - 60px);overflow-y:auto;overscroll-behavior:contain;
   }
   .site-nav.is-mobile-open .nav-dropdown{
     position:static;transform:none;opacity:1;visibility:visible;width:auto;padding-top:0;display:none;
