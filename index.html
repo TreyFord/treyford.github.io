@@ -95,6 +95,20 @@ a.role-card:hover{border-color:var(--accent)}
 .contact-link{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border:1px solid var(--line);border-radius:11px;background:#fff;color:var(--ink2);font-size:0.95rem;font-family:var(--sans);transition:all .15s;text-decoration:none}
 .contact-link:hover{border-color:var(--accent-hover);color:var(--accent);background:var(--accent-soft);text-decoration:none}
 .contact-link svg{width:17px;height:17px;flex-shrink:0}
+.listen-section>p{color:var(--ink2);font-size:1.08rem;line-height:1.75;max-width:64ch;margin-bottom:26px}
+.listen-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.listen-card{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--line);border-radius:var(--radius);background:#fff;color:var(--ink);transition:all .15s}
+.listen-card:hover{border-color:var(--accent);color:var(--ink);box-shadow:var(--shadow-hover)}
+.listen-media{position:relative;display:block;aspect-ratio:16/9;background:var(--gray-soft)}
+.listen-media img{display:block;width:100%;height:100%;object-fit:cover}
+.listen-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:60px;height:60px;border-radius:50%;background:rgba(255,255,255,.94);color:var(--accent);display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(2,6,23,.25);transition:all .15s}
+.listen-play svg{width:28px;height:28px}
+.listen-card:hover .listen-play{background:var(--accent);color:#fff}
+.listen-body{display:flex;flex-direction:column;gap:8px;padding:22px 24px 24px;flex:1}
+.listen-show{font-family:var(--mono);font-size:0.82rem;color:var(--ink3);letter-spacing:.02em}
+.listen-title{font-weight:700;font-size:1.15rem;line-height:1.35}
+.listen-text{color:var(--ink2);font-size:1rem;line-height:1.6}
+.listen-go{display:inline-flex;align-items:center;gap:8px;margin-top:auto;padding-top:8px;color:var(--accent);font-weight:600;font-size:0.95rem}
 .site-footer{padding:40px 0 72px;color:var(--ink3);font-size:0.8rem;font-family:var(--mono);letter-spacing:.04em;text-align:center;border-top:1px solid var(--line)}
 .footer-mark{display:inline-block;vertical-align:middle;margin-right:8px;color:var(--ink3)}
 a.footer-mark:hover{color:var(--ink)}
@@ -238,6 +252,33 @@ a.footer-mark:hover{color:var(--ink)}
       <a href="/advisory/" class="role-card" style="text-decoration:none;color:inherit;cursor:pointer">
         <div class="role-title">Strategic Advisor</div>
         <div class="role-org">Independent</div>
+      </a>
+    </div>
+  </section>
+
+  <section class="section listen-section">
+    <div class="section-header">
+      <h2>Before We Talk</h2>
+    </div>
+    <p>You can learn a lot about someone by listening to them for a while. Here are two good places to start.</p>
+    <div class="listen-grid">
+      <a class="listen-card" href="https://www.youtube.com/watch?v=r62A58s9AJE" target="_blank" rel="noopener">
+        <span class="listen-media"><img src="/interview-rsnake-show.jpg" width="960" height="540" loading="lazy" alt="Robert Hansen and Trey Ford talking on The RSnake Show"><span class="listen-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></span>
+        <span class="listen-body">
+        <span class="listen-show">The RSnake Show &middot; 2024</span>
+        <span class="listen-title">How I got here</span>
+        <span class="listen-text">It starts with a paper bag at a grocery store and gets to Black Hat, private equity and the CISO chair. Two hours and change with Robert &ldquo;RSnake&rdquo; Hansen.</span>
+        <span class="listen-go">Watch on YouTube &rarr;</span>
+        </span>
+      </a>
+      <a class="listen-card" href="https://www.youtube.com/watch?v=CiZ2uXtwIx8" target="_blank" rel="noopener">
+        <span class="listen-media"><img src="/interview-inflection-point.jpg" width="960" height="540" loading="lazy" alt="Trey Ford and Moudy Elbayadi talking on Inflection Point"><span class="listen-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></span>
+        <span class="listen-body">
+        <span class="listen-show">Inflection Point (EVOTEK) &middot; 2026</span>
+        <span class="listen-title">What&rsquo;s on my mind lately</span>
+        <span class="listen-text">What AI does for attackers, what it does to bug bounty queues, and why a CISO can&rsquo;t just say no to it. About 75 minutes with Moudy Elbayadi.</span>
+        <span class="listen-go">Watch on YouTube &rarr;</span>
+        </span>
       </a>
     </div>
   </section>
