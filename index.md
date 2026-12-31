@@ -28,9 +28,9 @@ Full archive of appearances: https://media.asktrey.com
 - Senior Advisor — Momentum Cyber ([profile](https://momentumcyber.com/team/))
 - Strategic Advisor — Independent
 
-## Before We Talk
+## Get to Know Me
 
-You can learn a lot about someone by listening to them for a while. Here are two good places to start.
+You can learn a lot about someone by listening to them for a while. If you'd like, here are two good places to start.
 
 - How I got here: [The RSnake Show, 2024](https://www.youtube.com/watch?v=r62A58s9AJE)
 - What's on my mind lately: [Inflection Point (EVOTEK), 2026](https://www.youtube.com/watch?v=CiZ2uXtwIx8)
