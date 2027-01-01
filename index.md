@@ -28,13 +28,6 @@ Full archive of appearances: https://media.asktrey.com
 - Senior Advisor — Momentum Cyber ([profile](https://momentumcyber.com/team/))
 - Strategic Advisor — Independent
 
-## If You're Interested...
-
-Fair warning: these two add up to about three and a half hours. That's roughly Austin to New York, so pack a snack.
-
-- How I got here: [The RSnake Show, 2024](https://www.youtube.com/watch?v=r62A58s9AJE)
-- What's on my mind lately: [Inflection Point (EVOTEK), 2026](https://www.youtube.com/watch?v=CiZ2uXtwIx8)
-
 ## Get in Touch
 
 - Email: info@asktrey.com
